@@ -80,12 +80,15 @@ function renderDetail(school) {
   const summary = getSchoolScoreSummary(school);
 
   const html = `
+    <!-- 校园横幅 -->
+    ${campusBannerHtml(school)}
+
     <!-- 头部信息 -->
     <div class="card" style="margin-bottom:20px;">
       <div class="card-body">
         <div class="flex-between" style="flex-wrap:wrap;gap:12px;">
           <div style="display:flex;align-items:flex-start;gap:16px;">
-            <div class="school-avatar" style="width:64px;height:64px;font-size:1.6rem;">${school.name.charAt(0)}</div>
+            ${coloredAvatarHtml(school)}
             <div>
               <h1 style="font-size:1.4rem;margin-bottom:6px;">${school.name}</h1>
               <div style="font-size:0.9rem;color:var(--text-light);margin-bottom:8px;">📍 ${school.city} ｜ 🏫 ${school.type} ｜ 🌐 <a href="${school.website}" target="_blank" rel="noopener">官网</a></div>
@@ -114,11 +117,13 @@ function renderDetail(school) {
     <div class="card" style="margin-bottom:20px;">
       <div class="card-body">
         <div class="section-title">🏫 校园条件</div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;font-size:0.9rem;">
-          <div><strong>📍 地址：</strong>${school.campus?.address || '-'}</div>
-          <div><strong>🛏️ 住宿：</strong>${school.campus?.dormitory || '-'}</div>
+        <div class="campus-cards">
+          <div class="campus-card"><span class="campus-icon">📍</span><span class="campus-text"><strong>地址</strong><br>${school.campus?.address || '-'}</span></div>
+          <div class="campus-card"><span class="campus-icon">🛏️</span><span class="campus-text"><strong>住宿</strong><br>${school.campus?.dormitory || '-'}</span></div>
         </div>
-        <div style="margin-top:12px;font-size:0.9rem;"><strong>🌳 校园环境：</strong>${school.campus?.environment || '-'}</div>
+        <div class="campus-cards" style="margin-top:8px;">
+          <div class="campus-card" style="grid-column:1/-1;"><span class="campus-icon">🌳</span><span class="campus-text"><strong>校园环境</strong><br>${school.campus?.environment || '-'}</span></div>
+        </div>
       </div>
     </div>
 

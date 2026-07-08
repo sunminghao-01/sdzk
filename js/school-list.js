@@ -245,7 +245,7 @@ function renderSchools() {
 
     return `
       <div class="card school-card card-clickable" onclick="location.href='school-detail.html?id=${s.id}'">
-        <div class="school-avatar">${s.name.charAt(0)}</div>
+        ${coloredAvatarHtml(s)}
         <div class="school-info">
           <div class="school-name">${s.name}</div>
           <div class="school-meta">📍 ${s.city} ｜ 📚 ${majorCount} 个专业 ｜ ${s.type}</div>

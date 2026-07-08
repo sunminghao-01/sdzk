@@ -190,6 +190,33 @@ function getSchoolScoreSummary(school) {
   return hasScores ? { min: minScore, max: maxScore } : null;
 }
 
+// --- 校园主题色生成（基于学校名hash） ---
+const campusGradients = [
+  'linear-gradient(135deg, #4A90D9, #2C6BB0)',
+  'linear-gradient(135deg, #5B8C5A, #3D6B3C)',
+  'linear-gradient(135deg, #E8845C, #D06840)',
+  'linear-gradient(135deg, #7B5EA7, #5A3E85)',
+  'linear-gradient(135deg, #3D9E8B, #267A68)',
+  'linear-gradient(135deg, #D4788F, #B85A70)',
+  'linear-gradient(135deg, #5A9EBA, #3E7D96)',
+  'linear-gradient(135deg, #C4905A, #A07040)',
+];
+function campusColor(schoolId) {
+  let hash = 0;
+  for (let i = 0; i < schoolId.length; i++) {
+    hash = schoolId.charCodeAt(i) + ((hash << 5) - hash);
+  }
+  return campusGradients[Math.abs(hash) % campusGradients.length];
+}
+function campusBannerHtml(school) {
+  return `<div class="campus-banner" style="background:${campusColor(school.id)};">
+    <div class="banner-text">${school.name.charAt(0)}</div>
+  </div>`;
+}
+function coloredAvatarHtml(school) {
+  return `<div class="school-avatar-colored" style="background:${campusColor(school.id)};color:#fff;">${school.name.charAt(0)}</div>`;
+}
+
 // --- 格式化数字 ---
 function fmtNum(n) {
   if (n === undefined || n === null) return '-';
