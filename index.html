@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>山东省公办专科志愿参考</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hero { padding: 52px 16px 36px; }
+    .hero h1 { font-size: 2rem; }
+    .hero p { font-size: 1.05rem; max-width: 480px; margin: 0 auto 28px; }
+    .hero .search-large { max-width: 520px; margin: 0 auto 28px; }
+    .quick-search-results { max-width: 520px; margin: 0 auto; position: relative; }
+    .stats-section { margin: 40px 0 20px; }
+    .tips-section { background: var(--white); border-radius: var(--radius-lg); padding: 24px; margin: 32px 0; }
+    .tips-section h2 { font-size: 1.1rem; margin-bottom: 12px; color: var(--primary-dark); }
+    .tips-section ol { padding-left: 20px; }
+    .tips-section li { margin-bottom: 8px; font-size: 0.9rem; line-height: 1.7; }
+    .tips-section li::marker { color: var(--primary); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="header"></div>
+
+  <main class="main">
+    <div class="container">
+      <!-- Hero -->
+      <section class="hero">
+        <h1>🎓 山东省公办专科志愿参考</h1>
+        <p>汇集山东省公办专科院校信息，助力高考志愿填报</p>
+        <div class="search-large search-box">
+          <input type="text" id="heroSearch" placeholder="输入学校名称，如「山东商业职业技术学院」" autocomplete="off">
+          <button onclick="goToSchool()">🔍 搜索</button>
+        </div>
+        <div class="quick-search-results" id="heroSuggest" style="display:none;"></div>
+      </section>
+
+      <!-- 快速入口 -->
+      <section class="feature-cards">
+        <div class="card feature-card" onclick="location.href='school-list.html'">
+          <div class="feature-icon blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+          </div>
+          <h3>📋 院校列表</h3>
+          <p>浏览全部院校，按城市/类别筛选</p>
+        </div>
+        <div class="card feature-card" onclick="location.href='match.html'">
+          <div class="feature-icon orange">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3>🎯 智能匹配</h3>
+          <p>输入分数位次，自动匹配院校</p>
+        </div>
+        <div class="card feature-card" onclick="location.href='compare.html'">
+          <div class="feature-icon green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7"/></svg>
+          </div>
+          <h3>📊 院校对比</h3>
+          <p>最多4所院校并排比较</p>
+        </div>
+        <div class="card feature-card" onclick="location.href='favorites.html'">
+          <div class="feature-icon red">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          </div>
+          <h3>⭐ 我的收藏</h3>
+          <p>收藏感兴趣的学校随时查看</p>
+        </div>
+      </section>
+
+      <!-- 统计 -->
+      <section class="stats-section" id="statsSection">
+        <div class="stats-row" id="statsRow">
+          <div class="stat-item"><div class="stat-num" id="statSchools">-</div><div class="stat-label">覆盖院校</div></div>
+          <div class="stat-item"><div class="stat-num" id="statCities">-</div><div class="stat-label">覆盖城市</div></div>
+          <div class="stat-item"><div class="stat-num" id="statMajors">-</div><div class="stat-label">收录专业</div></div>
+        </div>
+      </section>
+
+      <!-- 使用指南 -->
+      <section class="tips-section">
+        <h2>💡 使用指南</h2>
+        <ol>
+          <li><strong>浏览院校</strong> — 点击「院校列表」查看全部公办专科院校，可按城市、等级、专业类别筛选</li>
+          <li><strong>查看详情</strong> — 点击任意学校查看详细专业、历年分数线和校园信息</li>
+          <li><strong>智能匹配</strong> — 输入你的高考分数和位次，系统自动分为冲刺/稳妥/保底三档推荐</li>
+          <li><strong>院校对比</strong> — 将感兴趣的多所学校加入对比列表，横向比较各维度优劣</li>
+          <li><strong>收藏管理</strong> — 随时点击星标收藏心仪学校，统一管理</li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <div class="footer"></div>
+
+  <script src="data/schools.js"></script>
+  <script src="js/common.js"></script>
+  <script>
+    // 初始化统计
+    (async function() {
+      const schools = await loadSchools();
+      document.getElementById('statSchools').textContent = schools.length + ' 所';
+      const cities = new Set(schools.map(s => s.city));
+      document.getElementById('statCities').textContent = cities.size + ' 个';
+      let majorCount = 0;
+      schools.forEach(s => { if (s.majors) majorCount += s.majors.length; });
+      document.getElementById('statMajors').textContent = majorCount + ' 个';
+    })();
+
+    // 搜索联想
+    const heroInput = document.getElementById('heroSearch');
+    const heroSuggest = document.getElementById('heroSuggest');
+    heroInput.addEventListener('input', async function() {
+      const q = this.value.trim();
+      if (q.length < 1) { heroSuggest.style.display = 'none'; return; }
+      const schools = await loadSchools();
+      const matched = schools.filter(s => s.name.includes(q));
+      if (matched.length === 0) { heroSuggest.style.display = 'none'; return; }
+      heroSuggest.innerHTML = '<div class="suggest-dropdown" style="position:relative;">' +
+        matched.slice(0, 6).map(s =>
+          `<div class="suggest-item" onclick="location.href='school-detail.html?id=${s.id}'">${s.name} <span class="text-light">— ${s.city}</span></div>`
+        ).join('') + '</div>';
+      heroSuggest.style.display = 'block';
+    });
+
+    document.addEventListener('click', function(e) {
+      if (!heroInput.contains(e.target) && !heroSuggest.contains(e.target)) {
+        heroSuggest.style.display = 'none';
+      }
+    });
+
+    function goToSchool() {
+      const q = heroInput.value.trim();
+      if (!q) return;
+      loadSchools().then(schools => {
+        const found = schools.find(s => s.name.includes(q));
+        if (found) {
+          location.href = 'school-detail.html?id=' + found.id;
+        } else {
+          location.href = 'school-list.html?search=' + encodeURIComponent(q);
+        }
+      });
+    }
+
+    // 回车搜索
+    heroInput.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter') goToSchool();
+    });
+  </script>
+</body>
+</html>

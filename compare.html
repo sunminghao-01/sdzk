@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>院校对比 - 山东省公办专科志愿参考</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="header"></div>
+
+  <main class="main">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">首页</a><span class="sep">›</span><span>院校对比</span>
+      </div>
+
+      <div class="flex-between mb-16" style="flex-wrap:wrap;gap:12px;">
+        <h1 style="font-size:1.3rem;">📊 院校对比</h1>
+        <button class="btn btn-outline btn-sm" onclick="clearAllCompare()">🗑️ 清空全部</button>
+      </div>
+
+      <!-- 对比栏 -->
+      <div class="compare-bar" id="compareBar">
+        <span style="font-size:0.9rem;color:var(--text-light);">对比院校：</span>
+        <div class="compare-schools" id="compareSchools">
+          <span style="color:var(--text-lighter);font-size:0.85rem;">还没有添加院校</span>
+        </div>
+        <div style="position:relative;">
+          <input type="text" class="compare-add-input" id="compareSearch" placeholder="添加院校..." autocomplete="off">
+          <div id="compareSuggest" style="display:none;position:absolute;top:100%;left:0;width:240px;"></div>
+        </div>
+      </div>
+
+      <!-- 对比表格 -->
+      <div id="compareContent">
+        <div class="empty-state">
+          <h3>📊 选择院校进行对比</h3>
+          <p>在上方搜索框输入学校名称添加，最多可对比4所</p>
+          <p style="font-size:0.82rem;color:var(--text-lighter);">💡 提示：在院校列表或详情页点击「加入对比」也可以添加</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="footer"></div>
+
+  <script src="data/schools.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/compare.js"></script>
+</body>
+</html>

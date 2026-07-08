@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的收藏 - 山东省公办专科志愿参考</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="header"></div>
+
+  <main class="main">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">首页</a><span class="sep">›</span><span>我的收藏</span>
+      </div>
+
+      <div class="flex-between mb-16" style="flex-wrap:wrap;gap:12px;">
+        <h1 style="font-size:1.3rem;">⭐ 我的收藏</h1>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-outline btn-sm" id="btnAddAllToCompare" onclick="addAllToCompare()" style="display:none;">➕ 全部加入对比</button>
+          <button class="btn btn-outline btn-sm" id="btnClearFavs" onclick="clearAllFavorites()" style="display:none;">🗑️ 清空收藏</button>
+        </div>
+      </div>
+
+      <div id="favoritesContent">
+        <div class="loading"><div class="spinner"></div><p class="mt-12">加载中...</p></div>
+      </div>
+    </div>
+  </main>
+
+  <div class="footer"></div>
+
+  <script src="data/schools.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/favorites.js"></script>
+</body>
+</html>

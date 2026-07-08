@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>院校列表 - 山东省公办专科志愿参考</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="header"></div>
+
+  <main class="main">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">首页</a><span class="sep">›</span><span>院校列表</span>
+      </div>
+
+      <div class="flex-between mb-16" style="flex-wrap:wrap;gap:12px;">
+        <h1 style="font-size:1.3rem;">📋 全部院校</h1>
+        <div class="search-box" style="max-width:300px;">
+          <input type="text" id="searchInput" placeholder="搜索学校名称..." autocomplete="off">
+          <button onclick="applyFilters()">🔍</button>
+        </div>
+      </div>
+
+      <!-- 筛选面板 -->
+      <button class="filter-toggle" id="filterToggle" onclick="toggleFilter()">🔽 筛选条件</button>
+      <div class="filter-panel" id="filterPanel">
+        <!-- 城市 -->
+        <div class="filter-section">
+          <div class="filter-title">📍 城市</div>
+          <div class="filter-tags" id="cityFilters"></div>
+        </div>
+        <!-- 等级 -->
+        <div class="filter-section">
+          <div class="filter-title">🏅 院校等级</div>
+          <div class="filter-tags" id="tagFilters"></div>
+        </div>
+        <!-- 专业类别 -->
+        <div class="filter-section">
+          <div class="filter-title">📚 专业类别</div>
+          <div class="filter-tags" id="categoryFilters"></div>
+        </div>
+        <!-- 分数线区间 -->
+        <div class="filter-section">
+          <div class="filter-title">📊 2025年最低分区间</div>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            <input type="number" id="scoreMin" class="form-input" style="width:110px;" placeholder="最低分" min="150" max="750">
+            <span style="color:var(--text-light);">—</span>
+            <input type="number" id="scoreMax" class="form-input" style="width:110px;" placeholder="最高分" min="150" max="750">
+          </div>
+        </div>
+        <div style="display:flex;gap:8px;margin-top:12px;">
+          <button class="btn btn-primary btn-sm" onclick="applyFilters()">应用筛选</button>
+          <button class="btn btn-outline btn-sm" onclick="resetFilters()">重置</button>
+        </div>
+      </div>
+
+      <!-- 排序 + 结果 -->
+      <div class="flex-between mb-16" style="flex-wrap:wrap;gap:8px;">
+        <div class="result-count" id="resultCount">共 <strong>0</strong> 所院校</div>
+        <div class="sort-bar" id="sortBar">
+          <span>排序：</span>
+          <button class="sort-btn active" data-sort="default">默认</button>
+          <button class="sort-btn" data-sort="score-desc">分数线↓</button>
+          <button class="sort-btn" data-sort="score-asc">分数线↑</button>
+          <button class="sort-btn" data-sort="city">按城市</button>
+        </div>
+      </div>
+
+      <!-- 学校列表 -->
+      <div id="schoolList" style="display:grid;gap:16px;">
+        <div class="loading"><div class="spinner"></div><p class="mt-12">加载中...</p></div>
+      </div>
+    </div>
+  </main>
+
+  <div class="footer"></div>
+
+  <script src="data/schools.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/school-list.js"></script>
+</body>
+</html>

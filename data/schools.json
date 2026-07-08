@@ -1,0 +1,637 @@
+[
+  {
+    "id": "sdshangzhi",
+    "name": "山东商业职业技术学院",
+    "city": "济南",
+    "type": "财经类",
+    "website": "https://www.sict.edu.cn",
+    "tags": ["双高计划A档", "国家示范", "优质校"],
+    "intro": "山东商业职业技术学院是经教育部批准设立的省属公办全日制普通高校，始建于1936年，是中国特色高水平高职学校建设单位（A档）、国家示范性高职院校。学校位于济南市，设有商科、工科、艺术设计等多个学科门类，在财经商贸、信息技术等领域具有显著优势。",
+    "campus": {
+      "address": "济南市历城区旅游路4516号",
+      "dormitory": "4-6人间，配备空调、暖气、独立卫生间，24小时热水供应",
+      "environment": "校园占地面积2600余亩，建筑面积70余万平方米。校园环境优美，拥有现代化教学楼、图书馆、体育馆、实训中心等完备设施。"
+    },
+    "majors": [
+      {
+        "name": "市场营销",
+        "category": "财经商贸",
+        "isFeatured": true,
+        "tuition": 4800,
+        "employment": "面向各类企业从事市场调研、营销策划、销售管理、客户服务等工作",
+        "admissionPlans": { "2026": 120 },
+        "scores": {
+          "2023": { "minScore": 420, "avgScore": 438, "minRank": 245000 },
+          "2024": { "minScore": 428, "avgScore": 445, "minRank": 238000 },
+          "2025": { "minScore": 435, "avgScore": 450, "minRank": 230000 }
+        }
+      },
+      {
+        "name": "软件技术",
+        "category": "电子信息",
+        "isFeatured": true,
+        "tuition": 5000,
+        "employment": "面向IT企业、互联网公司等从事软件开发、软件测试、系统运维等工作",
+        "admissionPlans": { "2026": 100 },
+        "scores": {
+          "2023": { "minScore": 432, "avgScore": 450, "minRank": 230000 },
+          "2024": { "minScore": 440, "avgScore": 456, "minRank": 222000 },
+          "2025": { "minScore": 445, "avgScore": 462, "minRank": 215000 }
+        }
+      },
+      {
+        "name": "大数据与会计",
+        "category": "财经商贸",
+        "isFeatured": true,
+        "tuition": 4800,
+        "employment": "面向企事业单位从事会计核算、财务管理、审计、税务等工作",
+        "admissionPlans": { "2026": 150 },
+        "scores": {
+          "2023": { "minScore": 438, "avgScore": 455, "minRank": 222000 },
+          "2024": { "minScore": 445, "avgScore": 462, "minRank": 215000 },
+          "2025": { "minScore": 452, "avgScore": 468, "minRank": 208000 }
+        }
+      },
+      {
+        "name": "电子商务",
+        "category": "财经商贸",
+        "isFeatured": false,
+        "tuition": 4800,
+        "employment": "面向电商企业从事网店运营、网络营销、跨境电商、客户服务等工作",
+        "admissionPlans": { "2026": 90 },
+        "scores": {
+          "2023": { "minScore": 415, "avgScore": 432, "minRank": 252000 },
+          "2024": { "minScore": 422, "avgScore": 440, "minRank": 245000 },
+          "2025": { "minScore": 428, "avgScore": 445, "minRank": 238000 }
+        }
+      },
+      {
+        "name": "物联网应用技术",
+        "category": "电子信息",
+        "isFeatured": false,
+        "tuition": 5000,
+        "employment": "面向物联网相关企业从事设备安装调试、系统集成、应用开发等工作",
+        "admissionPlans": { "2026": 80 },
+        "scores": {
+          "2023": { "minScore": 425, "avgScore": 442, "minRank": 240000 },
+          "2024": { "minScore": 432, "avgScore": 450, "minRank": 232000 },
+          "2025": { "minScore": 438, "avgScore": 455, "minRank": 225000 }
+        }
+      }
+    ]
+  },
+  {
+    "id": "rizhaozhiyuan",
+    "name": "日照职业技术学院",
+    "city": "日照",
+    "type": "综合类",
+    "website": "https://www.rzpt.cn",
+    "tags": ["双高计划B档", "国家示范", "优质校"],
+    "intro": "日照职业技术学院创建于1988年，是教育部批准建立的山东省第一所高等职业院校，是国家示范性高职院校、中国特色高水平高职学校建设单位（B档）。学校坐落于美丽的海滨城市日照，依山傍海，环境优美。水产养殖技术、旅游管理等专业在全国具有较高知名度。",
+    "campus": {
+      "address": "日照市东港区烟台路16号",
+      "dormitory": "4-6人间，配备空调、暖气、独立卫生间",
+      "environment": "校园占地1400余亩，建筑面积50余万平方米。紧邻大海，校园绿化覆盖率超过60%，是山东省花园式单位。"
+    },
+    "majors": [
+      {
+        "name": "水产养殖技术",
+        "category": "农林牧渔",
+        "isFeatured": true,
+        "tuition": 4500,
+        "employment": "面向水产养殖企业、渔业管理部门从事水产养殖、病害防治、水产品加工等工作",
+        "admissionPlans": { "2026": 60 },
+        "scores": {
+          "2023": { "minScore": 360, "avgScore": 382, "minRank": 320000 },
+          "2024": { "minScore": 368, "avgScore": 390, "minRank": 312000 },
+          "2025": { "minScore": 375, "avgScore": 396, "minRank": 305000 }
+        }
+      },
+      {
+        "name": "旅游管理",
+        "category": "旅游",
+        "isFeatured": true,
+        "tuition": 4800,
+        "employment": "面向旅行社、旅游景区、高星级酒店等从事导游、计调、景区管理等工作",
+        "admissionPlans": { "2026": 100 },
+        "scores": {
+          "2023": { "minScore": 355, "avgScore": 375, "minRank": 328000 },
+          "2024": { "minScore": 362, "avgScore": 382, "minRank": 320000 },
+          "2025": { "minScore": 370, "avgScore": 390, "minRank": 312000 }
+        }
+      },
+      {
+        "name": "软件技术",
+        "category": "电子信息",
+        "isFeatured": false,
+        "tuition": 5000,
+        "employment": "面向IT企业从事软件开发、Web前端开发、软件测试等工作",
+        "admissionPlans": { "2026": 90 },
+        "scores": {
+          "2023": { "minScore": 395, "avgScore": 415, "minRank": 272000 },
+          "2024": { "minScore": 402, "avgScore": 420, "minRank": 265000 },
+          "2025": { "minScore": 410, "avgScore": 428, "minRank": 258000 }
+        }
+      },
+      {
+        "name": "汽车检测与维修技术",
+        "category": "装备制造",
+        "isFeatured": false,
+        "tuition": 5000,
+        "employment": "面向汽车4S店、维修企业从事汽车检测、维修、售后服务等工作",
+        "admissionPlans": { "2026": 80 },
+        "scores": {
+          "2023": { "minScore": 345, "avgScore": 368, "minRank": 340000 },
+          "2024": { "minScore": 352, "avgScore": 375, "minRank": 332000 },
+          "2025": { "minScore": 360, "avgScore": 382, "minRank": 325000 }
+        }
+      },
+      {
+        "name": "学前教育",
+        "category": "教育与体育",
+        "isFeatured": true,
+        "tuition": 4500,
+        "employment": "面向幼儿园、早教机构从事幼儿教育、保育、课程开发等工作",
+        "admissionPlans": { "2026": 120 },
+        "scores": {
+          "2023": { "minScore": 380, "avgScore": 400, "minRank": 295000 },
+          "2024": { "minScore": 388, "avgScore": 408, "minRank": 288000 },
+          "2025": { "minScore": 395, "avgScore": 415, "minRank": 280000 }
+        }
+      }
+    ]
+  },
+  {
+    "id": "zibozhiyuan",
+    "name": "淄博职业学院",
+    "city": "淄博",
+    "type": "综合类",
+    "website": "https://www.zbvc.edu.cn",
+    "tags": ["双高计划B档", "国家示范", "优质校"],
+    "intro": "淄博职业学院成立于2002年，是国家示范性高职院校、中国特色高水平高职学校建设单位（B档）。学院位于齐国故都淄博市，紧邻淄博新区核心区，校园环境优雅。化工技术、机电工程、艺术设计等专业群实力雄厚，与当地产业紧密结合。",
+    "campus": {
+      "address": "淄博市张店区联通路西首",
+      "dormitory": "6人间，配备空调、暖气、公共浴室，部分楼栋有独立卫生间",
+      "environment": "校园占地2000余亩，建筑面积60余万平方米。校内绿树成荫，有湖有亭，学习生活环境优良。拥有现代化实训大楼、图书馆、体育馆。"
+    },
+    "majors": [
+      {
+        "name": "应用化工技术",
+        "category": "生物与化工",
+        "isFeatured": true,
+        "tuition": 5000,
+        "employment": "面向化工企业从事生产操作、工艺控制、质量检验、安全管理等工作",
+        "admissionPlans": { "2026": 100 },
+        "scores": {
+          "2023": { "minScore": 365, "avgScore": 388, "minRank": 315000 },
+          "2024": { "minScore": 372, "avgScore": 395, "minRank": 308000 },
+          "2025": { "minScore": 380, "avgScore": 402, "minRank": 300000 }
+        }
+      },
+      {
+        "name": "机电一体化技术",
+        "category": "装备制造",
+        "isFeatured": true,
+        "tuition": 5000,
+        "employment": "面向制造企业从事机电设备操作、维护、自动化生产线调试等工作",
+        "admissionPlans": { "2026": 120 },
+        "scores": {
+          "2023": { "minScore": 388, "avgScore": 408, "minRank": 288000 },
+          "2024": { "minScore": 395, "avgScore": 415, "minRank": 280000 },
+          "2025": { "minScore": 402, "avgScore": 422, "minRank": 272000 }
+        }
+      },
+      {
+        "name": "数字媒体技术",
+        "category": "电子信息",
+        "isFeatured": true,
+        "tuition": 5000,
+        "employment": "面向文化传媒、互联网企业从事平面设计、视频制作、UI设计等工作",
+        "admissionPlans": { "2026": 80 },
+        "scores": {
+          "2023": { "minScore": 378, "avgScore": 398, "minRank": 300000 },
+          "2024": { "minScore": 385, "avgScore": 405, "minRank": 292000 },
+          "2025": { "minScore": 392, "avgScore": 412, "minRank": 285000 }
+        }
+      },
+      {
+        "name": "护理",
+        "category": "医药卫生",
+        "isFeatured": false,
+        "tuition": 5500,
+        "employment": "面向各级医院、社区卫生服务中心从事临床护理、社区护理等工作",
+        "admissionPlans": { "2026": 150 },
+        "scores": {
+          "2023": { "minScore": 400, "avgScore": 420, "minRank": 270000 },
+          "2024": { "minScore": 408, "avgScore": 428, "minRank": 262000 },
+          "2025": { "minScore": 415, "avgScore": 435, "minRank": 255000 }
+        }
+      },
+      {
+        "name": "陶瓷设计与工艺",
+        "category": "文化艺术",
+        "isFeatured": true,
+        "tuition": 6000,
+        "employment": "面向陶瓷企业、文创公司从事陶瓷设计、工艺制作、产品开发等工作",
+        "admissionPlans": { "2026": 40 },
+        "scores": {
+          "2023": { "minScore": 320, "avgScore": 345, "minRank": 370000 },
+          "2024": { "minScore": 328, "avgScore": 352, "minRank": 362000 },
+          "2025": { "minScore": 335, "avgScore": 360, "minRank": 355000 }
+        }
+      }
+    ]
+  },
+  {
+    "id": "qingdaozhiyuan",
+    "name": "青岛职业技术学院",
+    "city": "青岛",
+    "type": "综合类",
+    "website": "https://www.qtc.edu.cn",
+    "tags": ["国家示范", "优质校"],
+    "intro": "青岛职业技术学院始建于1951年，是国家示范性高职院校、国家优质专科高职院校。学院地处美丽的海滨城市青岛西海岸新区，区位优势明显。学院设有海尔学院、信息学院、旅游学院等，与海尔、海信等知名企业深度合作，毕业生就业质量高。",
+    "campus": {
+      "address": "青岛市黄岛区钱塘江路369号",
+      "dormitory": "4-6人间，配备空调、暖气、独立卫生间，部分公寓有阳台",
+      "environment": "校园占地800余亩，建筑面积30余万平方米。位于青岛西海岸新区核心地段，周边商业配套完善，交通便利，距海边仅需10分钟车程。"
+    },
+    "majors": [
+      {
+        "name": "制冷与空调技术",
+        "category": "装备制造",
+        "isFeatured": true,
+        "tuition": 5000,
+        "employment": "面向制冷空调企业从事产品设计、安装调试、售后技术支持等工作",
+        "admissionPlans": { "2026": 80 },
+        "scores": {
+          "2023": { "minScore": 390, "avgScore": 412, "minRank": 282000 },
+          "2024": { "minScore": 398, "avgScore": 420, "minRank": 275000 },
+          "2025": { "minScore": 405, "avgScore": 425, "minRank": 268000 }
+        }
+      },
+      {
+        "name": "酒店管理与数字化运营",
+        "category": "旅游",
+        "isFeatured": true,
+        "tuition": 4800,
+        "employment": "面向高星级酒店、度假村从事前台接待、客房管理、餐饮运营等工作",
+        "admissionPlans": { "2026": 100 },
+        "scores": {
+          "2023": { "minScore": 372, "avgScore": 392, "minRank": 305000 },
+          "2024": { "minScore": 380, "avgScore": 400, "minRank": 298000 },
+          "2025": { "minScore": 388, "avgScore": 408, "minRank": 290000 }
+        }
+      },
+      {
+        "name": "电子商务",
+        "category": "财经商贸",
+        "isFeatured": false,
+        "tuition": 4800,
+        "employment": "面向电商平台、外贸企业从事网店运营、跨境电商、直播电商等工作",
+        "admissionPlans": { "2026": 90 },
+        "scores": {
+          "2023": { "minScore": 382, "avgScore": 402, "minRank": 295000 },
+          "2024": { "minScore": 390, "avgScore": 410, "minRank": 288000 },
+          "2025": { "minScore": 398, "avgScore": 416, "minRank": 280000 }
+        }
+      },
+      {
+        "name": "服装与服饰设计",
+        "category": "文化艺术",
+        "isFeatured": false,
+        "tuition": 6000,
+        "employment": "面向服装企业从事服装设计、制版、生产管理等工作",
+        "admissionPlans": { "2026": 60 },
+        "scores": {
+          "2023": { "minScore": 330, "avgScore": 355, "minRank": 358000 },
+          "2024": { "minScore": 338, "avgScore": 362, "minRank": 350000 },
+          "2025": { "minScore": 345, "avgScore": 370, "minRank": 342000 }
+        }
+      },
+      {
+        "name": "机电一体化技术",
+        "category": "装备制造",
+        "isFeatured": true,
+        "tuition": 5000,
+        "employment": "与海尔集团合作培养，面向智能家电制造企业从事生产、维护、管理等工作",
+        "admissionPlans": { "2026": 110 },
+        "scores": {
+          "2023": { "minScore": 398, "avgScore": 418, "minRank": 275000 },
+          "2024": { "minScore": 405, "avgScore": 425, "minRank": 268000 },
+          "2025": { "minScore": 412, "avgScore": 432, "minRank": 260000 }
+        }
+      }
+    ]
+  },
+  {
+    "id": "weihaizhiyuan",
+    "name": "威海职业学院",
+    "city": "威海",
+    "type": "综合类",
+    "website": "https://www.whvc.edu.cn",
+    "tags": ["国家示范", "优质校"],
+    "intro": "威海职业学院是2000年经山东省人民政府批准成立的全日制公办高职院校，是国家示范性高职院校。学院位于美丽的海滨城市威海，拥有得天独厚的自然环境和人文环境。船舶工程、旅游管理、韩语等专业特色鲜明。",
+    "campus": {
+      "address": "威海市环翠区科技新城",
+      "dormitory": "4-6人间，配备暖气，部分楼栋有空调和独立卫生间",
+      "environment": "校园占地3000余亩，依山傍水，环境优美。校园内有完善的教学区、生活区、运动区，绿化率高达65%。"
+    },
+    "majors": [
+      {
+        "name": "船舶工程技术",
+        "category": "装备制造",
+        "isFeatured": true,
+        "tuition": 5000,
+        "employment": "面向造船企业、船舶设计公司从事船舶设计、建造、检验等工作",
+        "admissionPlans": { "2026": 70 },
+        "scores": {
+          "2023": { "minScore": 348, "avgScore": 370, "minRank": 335000 },
+          "2024": { "minScore": 355, "avgScore": 378, "minRank": 328000 },
+          "2025": { "minScore": 362, "avgScore": 385, "minRank": 320000 }
+        }
+      },
+      {
+        "name": "应用韩语",
+        "category": "教育与体育",
+        "isFeatured": true,
+        "tuition": 4500,
+        "employment": "面向对韩贸易企业、翻译公司从事商务翻译、外贸跟单、跨境电商等工作",
+        "admissionPlans": { "2026": 60 },
+        "scores": {
+          "2023": { "minScore": 358, "avgScore": 378, "minRank": 325000 },
+          "2024": { "minScore": 365, "avgScore": 385, "minRank": 318000 },
+          "2025": { "minScore": 372, "avgScore": 392, "minRank": 310000 }
+        }
+      },
+      {
+        "name": "旅游管理",
+        "category": "旅游",
+        "isFeatured": true,
+        "tuition": 4800,
+        "employment": "面向旅行社、旅游景区从事导游、计调、旅游策划等工作",
+        "admissionPlans": { "2026": 90 },
+        "scores": {
+          "2023": { "minScore": 352, "avgScore": 372, "minRank": 332000 },
+          "2024": { "minScore": 360, "avgScore": 380, "minRank": 325000 },
+          "2025": { "minScore": 368, "avgScore": 388, "minRank": 318000 }
+        }
+      },
+      {
+        "name": "烹饪工艺与营养",
+        "category": "旅游",
+        "isFeatured": false,
+        "tuition": 5000,
+        "employment": "面向星级酒店、餐饮企业从事中西餐烹饪、营养配餐、厨房管理等工作",
+        "admissionPlans": { "2026": 80 },
+        "scores": {
+          "2023": { "minScore": 320, "avgScore": 342, "minRank": 372000 },
+          "2024": { "minScore": 328, "avgScore": 350, "minRank": 365000 },
+          "2025": { "minScore": 335, "avgScore": 358, "minRank": 358000 }
+        }
+      },
+      {
+        "name": "电气自动化技术",
+        "category": "装备制造",
+        "isFeatured": false,
+        "tuition": 5000,
+        "employment": "面向制造企业从事电气设备安装、调试、维护及自动化系统设计等工作",
+        "admissionPlans": { "2026": 100 },
+        "scores": {
+          "2023": { "minScore": 368, "avgScore": 390, "minRank": 312000 },
+          "2024": { "minScore": 375, "avgScore": 398, "minRank": 305000 },
+          "2025": { "minScore": 382, "avgScore": 405, "minRank": 298000 }
+        }
+      }
+    ]
+  },
+  {
+    "id": "jinanzy",
+    "name": "济南职业学院",
+    "city": "济南",
+    "type": "综合类",
+    "website": "https://www.jnvc.edu.cn",
+    "tags": ["省级示范", "优质校"],
+    "intro": "济南职业学院是经山东省人民政府批准、教育部备案的公办全日制高职院校，是山东省示范性高职院校。学校地处山东省会济南，与众多企业建立深度校企合作关系，注重学生实践能力和职业素养的培养。",
+    "campus": {
+      "address": "济南市历下区舜耕路12号",
+      "dormitory": "6人间，配备空调、暖气、公共卫浴",
+      "environment": "校园占地1000余亩，位于济南市区核心地段，交通便利，周边配套设施齐全。校内教学楼、实训楼、图书馆、体育场馆一应俱全。"
+    },
+    "majors": [
+      {
+        "name": "计算机应用技术",
+        "category": "电子信息",
+        "isFeatured": true,
+        "tuition": 5000,
+        "employment": "面向IT企业从事计算机系统维护、网络管理、Web开发等工作",
+        "admissionPlans": { "2026": 100 },
+        "scores": {
+          "2023": { "minScore": 388, "avgScore": 408, "minRank": 290000 },
+          "2024": { "minScore": 395, "avgScore": 415, "minRank": 282000 },
+          "2025": { "minScore": 402, "avgScore": 420, "minRank": 275000 }
+        }
+      },
+      {
+        "name": "学前教育",
+        "category": "教育与体育",
+        "isFeatured": true,
+        "tuition": 4500,
+        "employment": "面向幼儿园、早教机构从事幼儿教育、课程设计等工作",
+        "admissionPlans": { "2026": 130 },
+        "scores": {
+          "2023": { "minScore": 378, "avgScore": 398, "minRank": 302000 },
+          "2024": { "minScore": 385, "avgScore": 405, "minRank": 295000 },
+          "2025": { "minScore": 392, "avgScore": 410, "minRank": 288000 }
+        }
+      },
+      {
+        "name": "机电一体化技术",
+        "category": "装备制造",
+        "isFeatured": false,
+        "tuition": 5000,
+        "employment": "面向制造企业从事设备操作维护、自动化生产线管理等工作",
+        "admissionPlans": { "2026": 80 },
+        "scores": {
+          "2023": { "minScore": 372, "avgScore": 392, "minRank": 308000 },
+          "2024": { "minScore": 380, "avgScore": 400, "minRank": 300000 },
+          "2025": { "minScore": 388, "avgScore": 406, "minRank": 292000 }
+        }
+      },
+      {
+        "name": "大数据与会计",
+        "category": "财经商贸",
+        "isFeatured": false,
+        "tuition": 4800,
+        "employment": "面向企事业单位从事出纳、会计核算、税务申报等工作",
+        "admissionPlans": { "2026": 110 },
+        "scores": {
+          "2023": { "minScore": 392, "avgScore": 412, "minRank": 285000 },
+          "2024": { "minScore": 400, "avgScore": 418, "minRank": 278000 },
+          "2025": { "minScore": 408, "avgScore": 425, "minRank": 270000 }
+        }
+      }
+    ]
+  },
+  {
+    "id": "yantaizhiyuan",
+    "name": "烟台职业学院",
+    "city": "烟台",
+    "type": "综合类",
+    "website": "https://www.ytvc.edu.cn",
+    "tags": ["省级示范", "优质校"],
+    "intro": "烟台职业学院是一所全日制公办高职院校，是山东省示范性高职院校。学院坐落于美丽的海滨城市烟台，依托烟台制造业基地优势，形成了以工科为主、多学科协调发展的办学格局。食品加工、智能制造等专业特色突出。",
+    "campus": {
+      "address": "烟台市莱山区滨海中路2018号",
+      "dormitory": "6人间，配备暖气，部分有空调",
+      "environment": "校园占地1500余亩，靠近海边，环境宜人。拥有较为完善的教学和生活设施，图书馆、体育馆、学生活动中心等齐全。"
+    },
+    "majors": [
+      {
+        "name": "食品检验检测技术",
+        "category": "食品药品与粮食",
+        "isFeatured": true,
+        "tuition": 5000,
+        "employment": "面向食品企业、质检机构从事食品检验、质量控制、安全管理等工作",
+        "admissionPlans": { "2026": 80 },
+        "scores": {
+          "2023": { "minScore": 358, "avgScore": 378, "minRank": 325000 },
+          "2024": { "minScore": 365, "avgScore": 385, "minRank": 318000 },
+          "2025": { "minScore": 372, "avgScore": 392, "minRank": 310000 }
+        }
+      },
+      {
+        "name": "数控技术",
+        "category": "装备制造",
+        "isFeatured": true,
+        "tuition": 5000,
+        "employment": "面向制造企业从事数控编程、数控机床操作、工艺设计等工作",
+        "admissionPlans": { "2026": 90 },
+        "scores": {
+          "2023": { "minScore": 365, "avgScore": 385, "minRank": 318000 },
+          "2024": { "minScore": 372, "avgScore": 392, "minRank": 310000 },
+          "2025": { "minScore": 380, "avgScore": 400, "minRank": 302000 }
+        }
+      },
+      {
+        "name": "软件技术",
+        "category": "电子信息",
+        "isFeatured": false,
+        "tuition": 5000,
+        "employment": "面向软件公司、互联网企业从事程序开发、测试、运维等工作",
+        "admissionPlans": { "2026": 100 },
+        "scores": {
+          "2023": { "minScore": 385, "avgScore": 405, "minRank": 295000 },
+          "2024": { "minScore": 392, "avgScore": 412, "minRank": 288000 },
+          "2025": { "minScore": 400, "avgScore": 418, "minRank": 280000 }
+        }
+      },
+      {
+        "name": "现代物流管理",
+        "category": "财经商贸",
+        "isFeatured": false,
+        "tuition": 4800,
+        "employment": "面向物流企业、企业物流部门从事仓储、运输、配送管理等工作",
+        "admissionPlans": { "2026": 70 },
+        "scores": {
+          "2023": { "minScore": 348, "avgScore": 368, "minRank": 338000 },
+          "2024": { "minScore": 355, "avgScore": 375, "minRank": 330000 },
+          "2025": { "minScore": 362, "avgScore": 382, "minRank": 322000 }
+        }
+      },
+      {
+        "name": "建筑工程技术",
+        "category": "土木建筑",
+        "isFeatured": false,
+        "tuition": 5000,
+        "employment": "面向建筑施工企业从事工程管理、质量检测、施工技术等工作",
+        "admissionPlans": { "2026": 80 },
+        "scores": {
+          "2023": { "minScore": 342, "avgScore": 362, "minRank": 345000 },
+          "2024": { "minScore": 350, "avgScore": 370, "minRank": 338000 },
+          "2025": { "minScore": 358, "avgScore": 378, "minRank": 330000 }
+        }
+      }
+    ]
+  },
+  {
+    "id": "weifangzhiyuan",
+    "name": "潍坊职业学院",
+    "city": "潍坊",
+    "type": "综合类",
+    "website": "https://www.wfvc.edu.cn",
+    "tags": ["省级示范", "优质校"],
+    "intro": "潍坊职业学院是一所全日制公办高职院校，是山东省示范性高职院校。学院位于世界风筝之都潍坊，依托潍坊现代农业和制造业优势，在农林、化工、机电等专业领域形成了鲜明特色。",
+    "campus": {
+      "address": "潍坊市奎文区东风东街243号",
+      "dormitory": "6人间，配备暖气，部分有空调，公共卫浴",
+      "environment": "校园占地2000余亩，分为两个校区。主校区位于潍坊市中心城区，地理位置优越。校园绿化良好，教学实训设施完善。"
+    },
+    "majors": [
+      {
+        "name": "园林技术",
+        "category": "农林牧渔",
+        "isFeatured": true,
+        "tuition": 4500,
+        "employment": "面向园林绿化企业、市政部门从事园林设计、施工、养护管理等工作",
+        "admissionPlans": { "2026": 70 },
+        "scores": {
+          "2023": { "minScore": 335, "avgScore": 358, "minRank": 352000 },
+          "2024": { "minScore": 342, "avgScore": 365, "minRank": 345000 },
+          "2025": { "minScore": 350, "avgScore": 372, "minRank": 338000 }
+        }
+      },
+      {
+        "name": "应用化工技术",
+        "category": "生物与化工",
+        "isFeatured": true,
+        "tuition": 5000,
+        "employment": "面向化工、制药企业从事生产操作、工艺管理、质量检验等工作",
+        "admissionPlans": { "2026": 90 },
+        "scores": {
+          "2023": { "minScore": 348, "avgScore": 370, "minRank": 338000 },
+          "2024": { "minScore": 355, "avgScore": 378, "minRank": 330000 },
+          "2025": { "minScore": 362, "avgScore": 385, "minRank": 322000 }
+        }
+      },
+      {
+        "name": "汽车制造与试验技术",
+        "category": "装备制造",
+        "isFeatured": false,
+        "tuition": 5000,
+        "employment": "面向汽车制造企业、汽车零部件企业从事生产、检测、质量管理等工作",
+        "admissionPlans": { "2026": 100 },
+        "scores": {
+          "2023": { "minScore": 340, "avgScore": 362, "minRank": 348000 },
+          "2024": { "minScore": 348, "avgScore": 370, "minRank": 340000 },
+          "2025": { "minScore": 355, "avgScore": 378, "minRank": 332000 }
+        }
+      },
+      {
+        "name": "计算机应用技术",
+        "category": "电子信息",
+        "isFeatured": false,
+        "tuition": 5000,
+        "employment": "面向企事业单位从事IT技术支持、网络管理、网站开发等工作",
+        "admissionPlans": { "2026": 90 },
+        "scores": {
+          "2023": { "minScore": 375, "avgScore": 395, "minRank": 308000 },
+          "2024": { "minScore": 382, "avgScore": 402, "minRank": 300000 },
+          "2025": { "minScore": 390, "avgScore": 410, "minRank": 292000 }
+        }
+      },
+      {
+        "name": "现代农业技术",
+        "category": "农林牧渔",
+        "isFeatured": true,
+        "tuition": 4500,
+        "employment": "面向农业企业、农业园区从事现代农业技术推广、生产管理等工作",
+        "admissionPlans": { "2026": 60 },
+        "scores": {
+          "2023": { "minScore": 310, "avgScore": 332, "minRank": 385000 },
+          "2024": { "minScore": 318, "avgScore": 340, "minRank": 378000 },
+          "2025": { "minScore": 325, "avgScore": 348, "minRank": 370000 }
+        }
+      }
+    ]
+  }
+]

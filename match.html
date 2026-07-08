@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>智能匹配 - 山东省公办专科志愿参考</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="header"></div>
+
+  <main class="main">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">首页</a><span class="sep">›</span><span>智能匹配</span>
+      </div>
+
+      <h1 style="font-size:1.3rem;margin-bottom:20px;">🎯 智能匹配</h1>
+
+      <!-- 输入表单 -->
+      <div class="card" style="margin-bottom:24px;">
+        <div class="card-body">
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;">
+            <div class="form-group">
+              <label class="form-label">🔢 你的高考分数</label>
+              <input type="number" id="matchScore" class="form-input" placeholder="例：400" min="150" max="750">
+            </div>
+            <div class="form-group">
+              <label class="form-label">📊 你的全省位次</label>
+              <input type="number" id="matchRank" class="form-input" placeholder="例：280000" min="1" max="999999">
+            </div>
+            <div class="form-group">
+              <label class="form-label">📍 目标城市（可选）</label>
+              <select id="matchCity" class="form-select">
+                <option value="">全部城市</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">📚 专业类别（可选）</label>
+              <select id="matchCategory" class="form-select">
+                <option value="">全部类别</option>
+              </select>
+            </div>
+          </div>
+          <div style="margin-top:16px;display:flex;gap:10px;">
+            <button class="btn btn-primary btn-lg" onclick="doMatch()">🔍 开始匹配</button>
+            <button class="btn btn-outline" onclick="resetMatch()">重置</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 匹配结果 -->
+      <div id="matchResult"></div>
+    </div>
+  </main>
+
+  <div class="footer"></div>
+
+  <script src="data/schools.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/match.js"></script>
+</body>
+</html>
