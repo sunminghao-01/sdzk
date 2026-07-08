@@ -86,14 +86,14 @@ async function doMatch() {
  * 超出20%：差距太大，不展示
  */
 function classifyByRank(userRank, majorMinRank) {
-  if (!majorMinRank || majorRank <= 0) return null;
+  if (!majorMinRank || majorMinRank <= 0) return null;
 
   const ratio = userRank / majorMinRank; // <1 表示用户更好
 
-  if (ratio <= 0.92) return 'bao';        // 用户好8%以上 → 保底
-  if (ratio > 0.92 && ratio <= 1.08) return 'wen';  // ±8%以内 → 稳妥
-  if (ratio > 1.08 && ratio <= 1.20) return 'chong'; // 差8-20% → 冲刺
-  return null; // 差20%以上不显示
+  if (ratio <= 0.88) return 'bao';        // 用户好12%以上 → 保底
+  if (ratio > 0.88 && ratio <= 1.12) return 'wen';  // ±12%以内 → 稳妥
+  if (ratio > 1.12 && ratio <= 1.25) return 'chong'; // 差12-25% → 冲刺
+  return null; // 差25%以上不显示
 }
 
 /**
@@ -105,9 +105,9 @@ function classifyByScore(userScore, majorMinScore) {
 
   const diff = userScore - majorMinScore;
 
-  if (diff >= 15) return 'bao';          // 高出15分以上 → 保底
-  if (diff > -10 && diff < 15) return 'wen';  // ±10~15分 → 稳妥
-  if (diff >= -25 && diff <= -10) return 'chong'; // 低10-25分 → 冲刺
+  if (diff >= 18) return 'bao';           // 高出18分以上 → 保底
+  if (diff > -15 && diff < 18) return 'wen';  // -15~+18分 → 稳妥
+  if (diff >= -30 && diff <= -15) return 'chong'; // 低15-30分 → 冲刺
   return null;
 }
 
